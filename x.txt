@@ -1,0 +1,5 @@
+test file for git
+1.create/modify/copy file(s)
+2.add them to staging area
+3.commit
+4.push to remote repository.
